@@ -45,7 +45,7 @@ function sig(){
 
 function des(){
      let cora = document.getElementById("corazon")
-     cora.style.width = '500px'
+     cora.style.width = '300px'
     setTimeout(bub, 7000)
    
 }
@@ -68,4 +68,5 @@ alert ("Главное чтобы было с тобой, все равно гд
 
 function shh() {
     alert("ШШШШШШШШШШШ))")
+
 }
