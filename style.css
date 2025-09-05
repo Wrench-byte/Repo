@@ -1,0 +1,138 @@
+.ojos{
+    width: 300px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+.esencia{
+   text-align: center;
+   border-style: dashed;
+   margin-left: 500px;
+   margin-right: 500px;
+   font-size: 30px;
+}
+
+.main{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+.img{
+    width: 200px;
+    border-radius: 50px;
+}
+.info{
+    margin-right: 400px;
+    margin-left: 400px;
+    border: 30px;
+    border-style:ridge;
+
+
+}
+
+
+button{
+    border-radius: 20px;
+    background-color: blue;
+    border-color: rgb(113, 113, 207);
+    color: white;
+   
+}
+
+.roots{
+    border-style: double;
+
+}
+
+.div1{
+    display: flex;
+    border-style: groove;
+}
+
+.div1 p{
+    text-align: center;
+    font-size: 42px;
+    
+}
+
+.div1 img{
+    margin: 10px;
+border-radius: 200px;
+width: 200px;
+}
+
+
+
+
+
+
+@media (max-width: 1500px){
+
+    .esencia{
+        text-align: center;
+        border-style: dashed;
+        margin-left: 20px;
+        margin-right: 20px;
+        font-size: 20px;
+    }
+    .main{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;}
+
+        .info{
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+            text-align: center;
+            border: 20px;
+            border-style: ridge;
+        }
+       
+
+
+
+}
+
+
+
+
+
+
+
+    
+    
+
+    
+    
+
+
+@keyframes entrada{
+    from{
+        opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }
+
+}
+
+
+
+
+
+.corazon{
+    animation-name: entrada;
+    animation-duration: 2s;
+    animation-fill-mode: forwards;
+    width: 900px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
