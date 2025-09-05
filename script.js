@@ -45,7 +45,7 @@ function sig(){
 
 function des(){
      let cora = document.getElementById("corazon")
-     cora.style.width = '100px'
+     cora.style.width = '200px'
     setTimeout(bub, 7000)
    
 }
@@ -70,4 +70,5 @@ function shh() {
     alert("ШШШШШШШШШШШ))")
 
 }
+
 
